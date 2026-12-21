@@ -16,15 +16,15 @@ This project answers three questions:
 * What should we do? — a recommended outreach action per facility
 
 ## Entire Project: 
-[Part 1: PostgreSQL]("https://github.com/sakurakonami/Hospital-Rehab-Analysis.git") 
+[Part 1: PostgreSQL](https://github.com/sakurakonami/Hospital-Rehab-Analysis.git) 
 
-[Part 2: MS Excel]("https://github.com/sakurakonami/IRF-Quality-Benchmarking.git")
+[Part 2: MS Excel](https://github.com/sakurakonami/IRF-Quality-Benchmarking.git)
 
-[Part 3: MS Power BI]("https://github.com/sakurakonami/IRF-Quality-Benchmarking-P3-Power-BI-.git")
+[Part 3: MS Power BI](https://github.com/sakurakonami/IRF-Quality-Benchmarking-P3-Power-BI-.git)
 
-[Part 4: Jupyter Notebook Python & Pandas]("https://github.com/sakurakonami/IRF-Quality-Benchmarking-P4-Python-.git")
+[Part 4: Jupyter Notebook Python & Pandas](https://github.com/sakurakonami/IRF-Quality-Benchmarking-P4-Python-.git)
 
-[Part 5: Tableau]("https://public.tableau.com/app/profile/tabitha.harr1183/viz/IRFP5/IRFPredicabilityDashboard?publish=yes")
+[Part 5: Tableau](https://public.tableau.com/app/profile/tabitha.harr1183/viz/IRFP5/IRFPredicabilityDashboard?publish=yes)
 
 ## Tools Used
 * Python Pandas, NumPy, Matplotlib, Jupyter Notebook, VS Code, SHAP, Scikit-learn
